@@ -17,5 +17,9 @@
   "bugs": {
     "url": "https://github.com/SarawutCoding/ticket-system/issues"
   },
-  "homepage": "https://github.com/SarawutCoding/ticket-system#readme"
+  "homepage": "https://github.com/SarawutCoding/ticket-system#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
 }
